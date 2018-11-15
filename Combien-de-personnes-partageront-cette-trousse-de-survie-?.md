@@ -1,0 +1,17 @@
+Vous devrez évidemment adapter votre trousse de survie au nombre de personnes qui en dépendront. Si vous partez en camping seul, vous n'aurez pas besoin d'autant d'informations sur les fournitures dans [SURVIMAX](HTTPS://WWW.SURVIMAX.FR) que si vous voyagez avec une équipe de 8 personnes. Le nombre de personnes qui dépendent de la trousse n'affectera pas certains articles de la trousse, mais en affectera d'autres. Par exemple, vous n'aurez besoin que d'un seul allume-feu, peu importe le nombre de personnes dans votre groupe. Par contre, vous devrez évidemment ajuster le nombre de couvertures d'espace fournies avec le kit, en fonction de la taille du groupe.
+
+Quel genre d'urgence pourriez-vous affronter ?
+
+Vous ferez face à différentes situations d'urgence potentielles dans différentes conditions et au cours de différentes activités. Par exemple, il est peu probable que vous souffriez d'une entorse à la cheville en traversant une baie en kayak, mais vous pourriez souffrir d'une piqûre de méduse. Par conséquent, un gel analgésique serait plus utile qu'un bandage d'as dans votre trousse de premiers soins. De plus, vous aurez peut-être besoin d'une trousse pour enlever les tiques si vous voyagez en forêt, mais vous trouverez qu'une crème pour les coups de soleil est plus utile lorsque vous voyagez dans un désert.
+
+Où allez-vous utiliser le kit ?
+
+Différents endroits présentent différents défis climatiques dont vous voudrez tenir compte dans vos décisions de fabrication de trousses de survie. Les voyages dans le nord du globe, par exemple, vous obligeront à faire face à des températures très froides. Cela peut rendre des choses comme les chauffe-mains d'urgence et le chocolat chaud importants dans votre trousse de survie. Par contre, si vous faites de la randonnée pédestre ou du camping sous les tropiques, vous voudrez vous préparer aux coups de chaleur, aux morsures de serpent et aux pluies torrentielles.
+
+Quelle expérience avez-vous en plein air ?
+
+En général, plus vous avez d'expérience en plein air, moins vous aurez besoin d'articles dans votre trousse de survie. Ceux qui sont très doués pour allumer des feux de camp n'auront peut-être pas besoin d'apporter des allumettes et de l'aide d'urgence, car un simple allume-feu suffira. De même, les amateurs de plein air expérimentés peuvent choisir d'apporter des objets comme des sacs à ordures plutôt que des ponchos, car ils peuvent être utilisés à diverses fins différentes, ce que les novices en plein air sont peu susceptibles d'avoir maîtrisé.
+
+Combien de temps êtes-vous susceptible d'attendre avant l'arrivée des secours ?
+
+Si vous traversez le Yukon en trek ou tentez de franchir la brèche de Darien, vous devrez peut-être attendre des semaines avant que de l'aide ne vous atteigne dans une situation de survie ; mais si vous vous dirigez vers votre parc national local, les sauveteurs d'urgence pourraient probablement vous atteindre en quelques heures seulement. Vous voudrez tenir compte de cette considération dans vos décisions concernant la fabrication de votre trousse. Si vous pouvez vous attendre à attendre longtemps avant l'arrivée des secours, vous aurez besoin de plus de fournitures que si vous vous dirigez vers une zone facilement accessible. Néanmoins, il est toujours sage d'avoir les fournitures pour durer plus longtemps que vous ne pensez en avoir besoin.
